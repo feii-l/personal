@@ -1,6 +1,13 @@
 
 [
     {
+        "id": "third-post",
+        "title": "Stu(dying)",
+        "date":"2026-11-24",
+        "text": "I studied for this one exam 3 days straight. When I sat down to take the test, my mind BLANKED. Do I have intelligence issues? It didn't go quite well, but at least it's over now (although I still have final exams and a project before winter break)! A little preview of happiness to come: My boyfriend got me a record player for my birthday coming up in 5 days. I have always wanted one!!! A few months ago I bought a Radiohead vinyl but I had no record player. Now I do! And it looks and sounds amazing. It has also been pretty cold these past few days. Finally, it feels like winter. "
+    },
+    
+    {
         "id": "second-post",
         "title": "Fixes",
         "date":"2026-11-17",

@@ -6,7 +6,8 @@ console.log("SITE_ROOT:", SITE_ROOT);
 
 const pages = [
   {url: "", title: "Home首页"},
-  {url: "blog/", title: "Blog博客"}
+  {url: "blog/", title: "Blog博客"},
+  {url: "favorites/", title:"Favorites收藏"}
 ]
 console.log("Pages:", pages);
 
