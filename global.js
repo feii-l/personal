@@ -20,10 +20,10 @@ navi.textContent = "Navigation导航"
 nav.append(navi)
 
 for (const page of pages) {
-    if (currentPath === SITE_ROOT.pathname && page.url === "blog/") {
-      console.log("Skipping link for Blog:", page.title);
-      continue;
-  }
+  //   if (currentPath === SITE_ROOT.pathname && page.url === "blog/") {
+  //     console.log("Skipping link for Blog:", page.title);
+  //     continue;
+  // }
 
   const link = document.createElement('a');
   link.href = new URL(page.url, SITE_ROOT).href;
